@@ -1,6 +1,48 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-05",
   "jobs": [
+    {
+      "id": "progress-inc-research-operations-coordinator-2026-12",
+      "title": "Research and Operations Coordinator",
+      "org": "Progress Inc.",
+      "location": "Maharajgunj, Kathmandu",
+      "mode": "Nepal",
+      "deadline": "2026-12-15",
+      "status": "open",
+      "link": "https://www.jobsnepal.com/research-and-operations-coordinator-145287",
+      "fit": 64,
+      "why": "Research consulting firm in social development. Your research, project management and team work match well. It is more about operations, proposals and business development than analysis.",
+      "requirements": "Master's in management, social science or related; 5+ years in research or development consulting; supervisory experience preferred. Email CV to jobs@progressinccompany.com, subject 'Research and Operations Coordinator – [Your Name]', by 15 Dec 2026.",
+      "added": "2026-12-05",
+      "type": "full-time",
+      "pay": {
+        "min": 40000,
+        "max": 90000,
+        "basis": "market estimate",
+        "note": "Not posted. Research firms in Nepal usually pay about NPR 40k–90k a month; a coordinator may get a bit more. Ask before you accept."
+      }
+    },
+    {
+      "id": "ifrc-heat-action-plans-review-2026-12",
+      "title": "Consultant: Review of Municipal Heat Action Plans in Nepal",
+      "org": "IFRC (with Finnish Red Cross)",
+      "location": "Kathmandu, with work in 2–3 municipalities",
+      "mode": "Nepal",
+      "deadline": "2026-12-10",
+      "status": "open",
+      "link": "https://www.jobsnepal.com/consultant-review-of-municipal-heat-action-plans-in-nepal-145134",
+      "fit": 55,
+      "why": "Climate adaptation research consultancy, so it can add side income. It includes a review of plan financing and monitoring, which fits your skills. But it needs field visits and a team, and the theme is heat and health, not finance.",
+      "requirements": "Technical and separate financial proposal, CVs, past work samples, two references, PAN/VAT, registration and tax clearance documents. Email Aliza.Baidya@ifrc.org by 10 Dec 2026.",
+      "added": "2026-12-05",
+      "type": "consultancy",
+      "pay": {
+        "min": null,
+        "max": null,
+        "basis": "unknown",
+        "note": "Fee not posted. You set it in your financial proposal."
+      }
+    },
     {
       "id": "progress-inc-research-officer-2026-11",
       "title": "Research Officer",
@@ -8,10 +50,10 @@
       "location": "Kathmandu",
       "mode": "Nepal",
       "deadline": "2026-11-30",
-      "status": "open",
+      "status": "closed",
       "link": "https://www.jobsnepal.com/research-officer-144950",
       "fit": 72,
-      "why": "Research consulting firm (research, M&E, data) in the social development sector. Matches your 2 years as Research Analyst at BBN and your data work. They ask for SPSS, Stata or R; you use Python, so say so clearly.",
+      "why": "Closed on 30 Nov 2026. Research firm in social development, a good match for your research and data work. The same firm has a new Coordinator role open now.",
       "requirements": "Master's degree; 3-4 years in research, M&E or development consulting. Apply by email: jobs@progressinccompany.com, subject 'Application for Research Officer – [Your Name]'.",
       "added": "2026-11-26",
       "type": "full-time",
@@ -113,10 +155,10 @@
       "location": "Japan (Mar 2027) + USA (Nov 2027)",
       "mode": "Remote",
       "deadline": "2026-12-01",
-      "status": "open",
+      "status": "closed",
       "link": "https://asiafoundation.org/the-asia-foundation-opens-applications-for-2027-development-fellows/",
       "fit": 62,
-      "why": "A year-long leadership fellowship you do alongside your job. Open to Nepalis under 40. They want a proven record and leadership in a development field, so lead with green finance, your KU project and Toastmasters.",
+      "why": "Closed on 1 Dec 2026. A year-long leadership fellowship done alongside your job, open to Nepalis under 40. It opens again around November each year.",
       "requirements": "Under 40 on 1 Jan 2027; conversant English; must attend Japan 11–20 Mar 2027 and USA 7–18 Nov 2027; US visa needed. Apply online by 1 Dec 2026.",
       "added": "2026-11-26",
       "type": "fellowship",
@@ -158,7 +200,7 @@
       "status": "closed",
       "link": "https://www.icimod.org/sandee/research-grants/",
       "fit": 66,
-      "why": "Research grant for early-career South Asian researchers in environmental economics. The last call opened in November 2025 and closed 31 Dec 2025. No new call was posted as of 28 Nov 2026, so keep checking. Your green finance work could become a proposal, ideally with a KU teacher.",
+      "why": "Research grant for early-career South Asian researchers in environmental economics. The last call closed 31 Dec 2025. No new call was posted as of 5 Dec 2026, so keep checking. Your green finance work could become a proposal, ideally with a KU teacher.",
       "requirements": "Researchers from South Asia / HKH; strong economics methods; people with relatives working with ICIMOD are not eligible.",
       "added": "2026-11-26",
       "type": "fellowship",
@@ -200,7 +242,7 @@
       "status": "closed",
       "link": "https://jobs.aiib.org/go/Graduate-Program/9829501/",
       "fit": 50,
-      "why": "Two-year rotational programme in infrastructure and green finance. Usually opens December–January. Past calls set a maximum of 5 years of experience, so you are borderline. Check each stream's rule.",
+      "why": "Two-year rotational programme in infrastructure and green finance. Applications usually run December to mid-February; not open yet on 5 Dec 2026. Past calls set a maximum of about 5 years of experience, so you are borderline. Check each stream's rule.",
       "requirements": "Master's degree with 1–2 years relevant experience (maximum about 5 years in past calls); fluent English.",
       "added": "2026-11-26",
       "type": "full-time",
@@ -226,12 +268,12 @@
     {
       "name": "SANDEE research grants",
       "link": "https://www.icimod.org/sandee/research-grants/",
-      "note": "Call usually opens in November, deadline end of December."
+      "note": "Call usually opens in November, deadline end of December. No new call seen as of 5 Dec 2026."
     },
     {
       "name": "Asia Foundation Development Fellows",
       "link": "https://asiafoundation.org/the-asia-foundation-opens-applications-for-2027-development-fellows/",
-      "note": "Opens around November each year; deadline early December."
+      "note": "Opens around November each year; deadline early December. 2027 round closed 1 Dec 2026."
     },
     {
       "name": "ICIMOD vacancies",
