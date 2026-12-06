@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Sustainability &amp; Green Finance Jobs – Nepal and Remote</title>
+<title>Job Tracker – Nepal, Remote and Abroad</title>
 <style>
   :root {
     --bg: #f6f7f4; --card: #ffffff; --ink: #1d2a24; --muted: #5d6b64;
@@ -70,8 +70,8 @@
 </head>
 <body>
 <header>
-  <h1>Sustainability &amp; Green Finance Jobs</h1>
-  <p>Nepal roles and remote roles open to Nepali applicants. Updated weekly. <span id="updated"></span></p>
+  <h1>Better-Paid Jobs Tracker</h1>
+  <p>Banking, risk, data, finance and development roles in Nepal, remote, and abroad. Updated weekly. <span id="updated"></span></p>
 </header>
 <main>
   <div class="summary">
@@ -94,6 +94,11 @@
     <button data-f="all" class="on">All</button>
     <button data-f="Nepal">Nepal</button>
     <button data-f="Remote">Remote</button>
+    <button data-f="Abroad">Abroad</button>
+    <button data-f="s:Banking &amp; risk">Banking &amp; risk</button>
+    <button data-f="s:Data &amp; tech">Data &amp; tech</button>
+    <button data-f="s:Finance &amp; strategy">Finance</button>
+    <button data-f="s:Development &amp; climate">Development</button>
     <button data-f="strong">Strong fit only</button>
     <button data-f="paysmore">Pays more / side income</button>
   </div>
@@ -123,9 +128,9 @@
     Score out of 100, based on my background: bank data analyst (credit risk model, portfolio growth, HR analytics),
     e-commerce analytics across 4 countries, 2 years of research for Fortune 500 clients, an MBA, and a Master's in
     Sustainable Development in progress.<br>
-    Theme fit (green or climate finance, financial inclusion, SDG finance, research or MEL) up to 40 ·
-    Skills fit up to 30 · Eligibility (nationality, years of experience) up to 20 ·
-    Practicality (Kathmandu or remote, works around a full-time job) up to 10.<br>
+    Role fit (credit risk, data analytics in finance, green finance highest; data/BI, FP&amp;A, research, MEL next) up to 40 ·
+    Skills fit up to 30 · Eligibility (nationality, years of experience, degree) up to 20 ·
+    Practicality (better pay, visa support abroad, or works around a full-time job) up to 10.<br>
     70+ = strong · 50–69 = good · below 50 = stretch.
   </p>
 </main>
@@ -198,7 +203,8 @@
 
   function card(j, b) {
     var d = daysLeft(j.deadline), tags = [];
-    tags.push('<span class="tag">' + esc(j.mode === "Remote" ? "Remote" : "Nepal") + " · " + esc(j.location) + "</span>");
+    tags.push('<span class="tag">' + esc(j.mode || "Nepal") + " · " + esc(j.location) + "</span>");
+    if (j.sector) tags.push('<span class="tag">' + esc(j.sector) + "</span>");
     if (b === "open" && d !== null) {
       tags.push('<span class="tag ' + (d <= 5 ? "soon" : "ok") + '">' +
         (d === 0 ? "Closes today" : d + " day" + (d === 1 ? "" : "s") + " left") + " · " + fmtDate(j.deadline) + "</span>");
@@ -225,6 +231,7 @@
       var c = payVerdict(j).cls;
       return c === "more" || c === "maybe" || c === "side";
     }
+    if (state.filter.indexOf("s:") === 0) return j.sector === state.filter.slice(2);
     return j.mode === state.filter;
   }
 
