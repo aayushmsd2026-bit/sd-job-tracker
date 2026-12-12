@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-12",
   "jobs": [
     {
       "id": "esewa-research-strategic-planning-officer-2026-12",
@@ -21,6 +21,28 @@
         "max": null,
         "basis": "unknown",
         "note": "Not posted. Mid-level fintech role; ask before applying further."
+      }
+    },
+    {
+      "id": "un-dco-data-analyst-p3-amman-2026-12",
+      "title": "Data Analyst (P-3), DCO Regional Office for Arab States",
+      "org": "United Nations Secretariat – Resident Coordinator System (DCO)",
+      "location": "Amman, Jordan",
+      "mode": "Abroad",
+      "sector": "Data & tech",
+      "deadline": "2027-01-20",
+      "status": "open",
+      "link": "https://unvacancies.org/jobs/data-analyst-N-289755",
+      "fit": 66,
+      "why": "UN international data post, open to all nationalities. Your SQL, Python and BI work fit well. It asks for 5 years with a master's, which you just meet; Arabic is only a plus.",
+      "requirements": "Master's in a quantitative field (or bachelor's + 2 extra years); 5+ yrs data analysis/data science; SQL, Python or R, Tableau/Power BI/Qlik, ETL; English (Arabic desirable). Job opening 289755.",
+      "added": "2026-12-12",
+      "type": "full-time",
+      "pay": {
+        "min": null,
+        "max": null,
+        "basis": "UN scale",
+        "note": "International salary in USD, far above Nepal pay (P-3)."
       }
     },
     {
@@ -46,6 +68,50 @@
       }
     },
     {
+      "id": "un-dco-data-analyst-p3-bangkok-2026-12",
+      "title": "Data Analyst (P-3), DCO Regional Office for Asia and the Pacific",
+      "org": "United Nations Secretariat – Resident Coordinator System (DCO)",
+      "location": "Bangkok, Thailand",
+      "mode": "Abroad",
+      "sector": "Data & tech",
+      "deadline": "2026-12-13",
+      "status": "open",
+      "link": "https://untalent.org/jobs/data-analyst-118",
+      "fit": 64,
+      "why": "Same UN P-3 data role as Amman, in the Asia-Pacific office. Strong skills match (SQL, Python, BI). Closes 13 Dec (New York time), so apply now.",
+      "requirements": "Master's in quantitative field (or bachelor's + 2 yrs); 5+ yrs data analysis/engineering/science; SQL, Python or R, Tableau/Power BI/Qlik; English.",
+      "added": "2026-12-12",
+      "type": "full-time",
+      "pay": {
+        "min": null,
+        "max": null,
+        "basis": "UN scale",
+        "note": "International salary in USD, far above Nepal pay (P-3)."
+      }
+    },
+    {
+      "id": "siddhartha-bank-data-engineer-2026-12",
+      "title": "Data Engineer (Senior Officer / Officer), Digital Enabler Department",
+      "org": "Siddhartha Bank Limited",
+      "location": "Kathmandu (Head Office)",
+      "mode": "Nepal",
+      "sector": "Data & tech",
+      "deadline": "2026-12-23",
+      "status": "open",
+      "link": "https://merorojgari.com/job/data-engineer/",
+      "fit": 64,
+      "why": "Bank data role using Python, SQL and Power BI; management and finance degrees accepted. It leans to data engineering (warehouses, cloud), which you have not done. Pay is likely close to current bank pay.",
+      "requirements": "Senior Officer: master's + 3 yrs or bachelor's + 4 yrs in BFIs, fintech, insurance or IT; Python/R/SQL, Power BI, data mining. Apply on siddharthabank.com/career.",
+      "added": "2026-12-12",
+      "type": "full-time",
+      "pay": {
+        "min": 60000,
+        "max": 110000,
+        "basis": "market estimate",
+        "note": "Not posted. Commercial bank Officer range; Senior Officer may be at the top."
+      }
+    },
+    {
       "id": "wfp-data-analyst-p2-rome-2026-12",
       "title": "Data Analyst (P-2), Office of the Inspector General",
       "org": "World Food Programme (WFP)",
@@ -68,25 +134,47 @@
       }
     },
     {
-      "id": "unops-finance-senior-analyst-copenhagen-2026-12",
-      "title": "Finance Senior Analyst (Analytics & Reporting)",
-      "org": "UNOPS",
-      "location": "Copenhagen, Denmark",
+      "id": "un-dco-data-analyst-p3-istanbul-2026-12",
+      "title": "Data Analyst (P-3), DCO Regional Office for Europe and Central Asia",
+      "org": "United Nations Secretariat – Resident Coordinator System (DCO)",
+      "location": "Istanbul, Türkiye",
       "mode": "Abroad",
-      "sector": "Finance & strategy",
-      "deadline": "2026-12-10",
+      "sector": "Data & tech",
+      "deadline": "2026-12-13",
       "status": "open",
-      "link": "https://careers.unops.org/careersmarketplace/JobDetail/Finance-Senior-Analyst-Analytics-Reporting/5182",
-      "fit": 60,
-      "why": "Finance data and reporting role at UN headquarters, open to all nationalities. Your MBA and data work fit. They want finance reporting experience in an international organisation, which you do not have yet.",
-      "requirements": "Bachelor's + 4 years or Master's + 2 years in finance, data science, economics or business; large datasets and data visualisation tools. IICA-1 (ICS-9).",
-      "added": "2026-12-06",
+      "link": "https://unvacancies.org/jobs/data-analyst-N-286258",
+      "fit": 62,
+      "why": "Same UN P-3 data role in the Istanbul office. Good skills match. Russian is a plus, which you do not have.",
+      "requirements": "Master's in quantitative field + 5 yrs (or bachelor's + 7); SQL, Python/R, ETL, Tableau/Power BI/Qlik; English (Russian desirable). Job opening 286258.",
+      "added": "2026-12-12",
       "type": "full-time",
       "pay": {
         "min": null,
         "max": null,
         "basis": "UN scale",
-        "note": "International IICA-1 contract in Copenhagen, paid in USD or DKK. Far above Nepal pay. Exact amount not posted."
+        "note": "International salary in USD, far above Nepal pay (P-3)."
+      }
+    },
+    {
+      "id": "unops-finance-senior-analyst-planning-budgeting-copenhagen-2026-12",
+      "title": "Finance Senior Analyst (Planning and Budgeting)",
+      "org": "UNOPS",
+      "location": "Copenhagen, Denmark",
+      "mode": "Abroad",
+      "sector": "Finance & strategy",
+      "deadline": "2026-12-17",
+      "status": "open",
+      "link": "https://www.impactpool.org/jobs/1251232",
+      "fit": 62,
+      "why": "FP&A-type role on an international contract, open to all nationalities. Your MBA counts for 2 years and Daraz counts as a large company. Missing: owning a budget cycle and ERP (SAP/Oracle).",
+      "requirements": "Bachelor's in finance/business/economics (master's can replace 2 yrs); 4 yrs financial planning, budgeting, analysis or reporting in a large organisation; ERP and Power BI/Tableau are assets; English.",
+      "added": "2026-12-12",
+      "type": "full-time",
+      "pay": {
+        "min": null,
+        "max": null,
+        "basis": "UN scale",
+        "note": "International salary in USD, far above Nepal pay (IICA-1; figure not posted)."
       }
     },
     {
@@ -131,28 +219,6 @@
         "max": null,
         "basis": "UN scale",
         "note": "International IICA-2 contract. Far above Nepal pay. Exact amount not posted."
-      }
-    },
-    {
-      "id": "ifrc-heat-action-plans-review-2026-12",
-      "title": "Consultant: Review of Municipal Heat Action Plans in Nepal",
-      "org": "IFRC (with Finnish Red Cross)",
-      "location": "Kathmandu, with work in 2–3 municipalities",
-      "mode": "Nepal",
-      "sector": "Development & climate",
-      "deadline": "2026-12-10",
-      "status": "open",
-      "link": "https://www.jobsnepal.com/consultant-review-of-municipal-heat-action-plans-in-nepal-145134",
-      "fit": 55,
-      "why": "Climate adaptation research consultancy, so it can add side income. It includes a review of plan financing and monitoring, which fits your skills. But it needs field visits and a team, and the theme is heat and health, not finance.",
-      "requirements": "Technical and separate financial proposal, CVs, past work samples, two references, PAN/VAT, registration and tax clearance documents. Email Aliza.Baidya@ifrc.org by 10 Dec 2026.",
-      "added": "2026-12-05",
-      "type": "consultancy",
-      "pay": {
-        "min": null,
-        "max": null,
-        "basis": "unknown",
-        "note": "Fee not posted. You set it in your financial proposal."
       }
     },
     {
@@ -222,28 +288,6 @@
       }
     },
     {
-      "id": "gcf-treasury-songdo-2026-12",
-      "title": "Treasury role, Department of the Treasury (grade F)",
-      "org": "Green Climate Fund (GCF)",
-      "location": "Songdo (Incheon), Korea",
-      "mode": "Abroad",
-      "sector": "Finance & strategy",
-      "deadline": "2026-12-09",
-      "status": "open",
-      "link": "https://www.impactpool.org/jobs/1250021",
-      "fit": 45,
-      "why": "Climate finance institution in Korea, international staff role. Your finance and data skills help, and BI skills are a plus. They want 5 years of treasury, cash-flow or liquidity work, which you do not have.",
-      "requirements": "Master's in finance or economics (or Bachelor's + 2 years); 5+ years in treasury, cash-flow forecasting, liquidity or financial analysis.",
-      "added": "2026-12-06",
-      "type": "full-time",
-      "pay": {
-        "min": null,
-        "max": null,
-        "basis": "international scale",
-        "note": "International GCF salary in USD. Far above Nepal pay. Not posted."
-      }
-    },
-    {
       "id": "undp-nbsap-monitoring-framework-consultant-2026-12",
       "title": "National Individual Consultant – NBSAP Monitoring Framework",
       "org": "UNDP Nepal",
@@ -266,25 +310,25 @@
       }
     },
     {
-      "id": "unicef-emops-data-analyst-consultant-2026-12",
-      "title": "Data Analyst Consultant, Global Cluster Coordination (remote, 7.5 months)",
-      "org": "UNICEF",
-      "location": "Remote (linked to Rome)",
-      "mode": "Remote",
-      "sector": "Data & tech",
-      "deadline": "2026-12-09",
+      "id": "siddhartha-bank-esg-officer-2026-12",
+      "title": "ESG Officer (Integrated Risk Management Department)",
+      "org": "Siddhartha Bank Limited",
+      "location": "Kathmandu (Head Office)",
+      "mode": "Nepal",
+      "sector": "Banking & risk",
+      "deadline": "2026-12-23",
       "status": "open",
-      "link": "https://jobs.unicef.org/jobs/data-analyst-consultant-unicef-office-of-emergency-programmes-emops-global-cluster-coordination-section-gccs-rome-italy-7-5-months-remote-597348-italy",
-      "fit": 42,
-      "why": "Remote UN data consultancy open to all nationalities. Power BI and data skills fit. They ask for 8+ years, so it is a stretch, and it may be close to full-time.",
-      "requirements": "Advanced degree (or first degree + 2 years); 8+ years in data analysis, information management, M&E or BI; Power BI (DAX), Excel, Power Query; Python/R/SQL desirable.",
-      "added": "2026-12-06",
-      "type": "consultancy",
+      "link": "https://merorojgari.com/job/esg-officer/",
+      "fit": 45,
+      "why": "Green finance and ESG risk inside a bank, a target area. It asks for an Environmental Science or Engineering degree, which you do not have. You also lack IFC Performance Standards and PCAF experience.",
+      "requirements": "Master's + 3 yrs or bachelor's + 4 yrs bank experience; degree in Environmental Science/Engineering; E&S risk, credit appraisal, IFC PS, PCAF, IFRS S1/S2.",
+      "added": "2026-12-12",
+      "type": "full-time",
       "pay": {
-        "min": null,
-        "max": null,
-        "basis": "unknown",
-        "note": "You submit your own financial proposal."
+        "min": 60000,
+        "max": 110000,
+        "basis": "market estimate",
+        "note": "Not posted. Commercial bank Officer range."
       }
     },
     {
@@ -310,25 +354,69 @@
       }
     },
     {
-      "id": "tabby-risk-analyst-credit-2026-12",
-      "title": "Risk Analyst (Credit Risk B2C)",
-      "org": "Tabby (UAE buy-now-pay-later fintech)",
-      "location": "Remote or Tabby hubs (Armenia, Georgia, Serbia, Poland, Spain)",
+      "id": "adb-risk-management-specialist-credit-manila-2026-12",
+      "title": "Risk Management Specialist (Credit Division, Office of Risk Management)",
+      "org": "Asian Development Bank (ADB)",
+      "location": "Manila, Philippines",
       "mode": "Abroad",
       "sector": "Banking & risk",
-      "deadline": null,
-      "status": "verify",
-      "link": "https://tabby.pinpointhq.com/en/postings/f378ff46-d107-49e3-b035-1095cf62cd48",
-      "fit": 65,
-      "why": "Consumer credit risk at a fast-growing fintech. Your loan default model, automated approvals and card portfolio work match closely. Relocation to a Tabby hub may be discussed, but the posting does not confirm a visa.",
-      "requirements": "2–4 years in credit risk or fraud analytics; SQL and Python; consumer lending/BNPL knowledge; within 4 hours of Dubai time.",
-      "added": "2026-12-06",
+      "deadline": "2027-01-04",
+      "status": "open",
+      "link": "https://www.adb.org/careers/261147",
+      "fit": 42,
+      "why": "International ADB credit risk post with relocation; Nepal is a member. Stretch: it needs 6+ years in project finance risk or appraisal. Your retail credit modelling is not project finance.",
+      "requirements": "Degree in finance/economics/engineering/accounting; 6+ yrs risk/origination/appraisal in project finance; credit assessment and financial modelling; English.",
+      "added": "2026-12-12",
       "type": "full-time",
       "pay": {
         "min": null,
         "max": null,
+        "basis": "UN scale",
+        "note": "International salary in USD, far above Nepal pay (ADB grade IS/TI1)."
+      }
+    },
+    {
+      "id": "unodc-me-specialist-consultant-2026-12",
+      "title": "International Consultant (M&E Specialist)",
+      "org": "UNODC",
+      "location": "Remote (linked to Bangkok)",
+      "mode": "Remote",
+      "sector": "Research",
+      "deadline": "2026-12-19",
+      "status": "open",
+      "link": "https://careers.un.org/jobSearchDescription/290068?language=en",
+      "fit": 40,
+      "why": "Home-based M&E work, Jan–Apr 2027, with data analysis and Power BI. It asks for 7 years of M&E in development, which you do not have. Stretch.",
+      "requirements": "Master's (or degree + 2 yrs); 7 yrs M&E in international development; Excel/Power BI; Outcome Mapping, MSC.",
+      "added": "2026-12-12",
+      "type": "consultancy",
+      "pay": {
+        "min": null,
+        "max": null,
         "basis": "unknown",
-        "note": "Not posted. Gulf fintech pay is usually well above Nepal pay."
+        "note": "Fee not stated."
+      }
+    },
+    {
+      "id": "unwomen-data-viz-social-media-consultant-2026-12",
+      "title": "Data Visualisation and Social Media Consultant (home-based)",
+      "org": "UN Women Multi-Country Office – Caribbean",
+      "location": "Home-based",
+      "mode": "Remote",
+      "sector": "Data & tech",
+      "deadline": "2026-12-14",
+      "status": "open",
+      "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38482",
+      "fit": 38,
+      "why": "Home-based, open to all. You match Python and Power BI. It also wants JavaScript and D3.js web work, which you lack.",
+      "requirements": "Master's (or degree + 2 yrs); 5 yrs data viz/web/social media; JavaScript, D3.js, Python/R, Power BI; English.",
+      "added": "2026-12-12",
+      "type": "consultancy",
+      "pay": {
+        "min": null,
+        "max": null,
+        "basis": "unknown",
+        "note": "Fee not stated."
       }
     },
     {
@@ -376,28 +464,6 @@
       }
     },
     {
-      "id": "finn-senior-credit-risk-manager-2026-12",
-      "title": "Senior Credit Risk Manager",
-      "org": "FINN",
-      "location": "Remote (Asia-Pacific/EMEA) or Singapore / Bangkok office",
-      "mode": "Remote",
-      "sector": "Banking & risk",
-      "deadline": null,
-      "status": "verify",
-      "link": "https://job-boards.eu.greenhouse.io/finnapp/jobs/4841658101",
-      "fit": 63,
-      "why": "The closest match to your credit risk work: consumer credit, scorecards, Python and SQL. It can be done remotely from Asia. It was first listed in October, so check it is still open.",
-      "requirements": "5+ years in consumer credit risk; scorecards / XGBoost; SQL and Python.",
-      "added": "2026-12-06",
-      "type": "full-time",
-      "pay": {
-        "min": null,
-        "max": null,
-        "basis": "unknown",
-        "note": "Not posted. A senior manager role; pay is likely well above Nepal pay."
-      }
-    },
-    {
       "id": "micro1-data-scientist-expert-2026-12",
       "title": "Data Scientist (Data Science Expert, AI training)",
       "org": "micro1",
@@ -428,7 +494,7 @@
       "sector": "Research",
       "deadline": null,
       "status": "verify",
-      "link": "https://himalayas.app/companies/euromonitor/jobs/freelance-report-writer-apac",
+      "link": "https://jobs.workable.com/view/287e68af-c999-4e3c-8dee-7df101751a73",
       "fit": 62,
       "why": "Freelance market research writing for a well-known research firm. Your 2 years of Fortune 500 market research fit well. Good side income you can do on weekends.",
       "requirements": "Market research, equity research or consulting background; turning data into client reports. Listing open until 20 Jan 2027.",
@@ -486,47 +552,69 @@
       }
     },
     {
-      "id": "paypay-data-analyst-tokyo-2026-12",
-      "title": "Data Analyst (Product Division)",
-      "org": "PayPay (Japanese payments app)",
-      "location": "Tokyo, Japan (hybrid)",
+      "id": "agoda-senior-business-analyst-new-verticals-bangkok-2026-12",
+      "title": "Senior Business Analyst, New Verticals (relocation provided)",
+      "org": "Agoda",
+      "location": "Bangkok, Thailand",
       "mode": "Abroad",
       "sector": "Data & tech",
       "deadline": null,
       "status": "verify",
-      "link": "https://job-boards.greenhouse.io/paypay/jobs/5184450004",
+      "link": "https://job-boards.greenhouse.io/agoda/jobs/8203656",
       "fit": 60,
-      "why": "Fintech data job that offers a visa and relocation support. Your 3+ years of analysis and payments-adjacent work fit. They use BigQuery and dbt and prefer Japanese, but it is not required.",
-      "requirements": "3+ years in data analysis; statistics; A/B testing; BigQuery and dbt; payments/fintech experience preferred; Japanese preferred, not required.",
-      "added": "2026-12-06",
+      "why": "Growth analytics (CAC, LTV, retention) for new products, including financial products. Your Daraz CRM work fits well. Relocation is provided; check the posting is still open.",
+      "requirements": "3+ yrs in e-commerce, consulting, travel or fintech with marketing/strategy work; SQL and/or BI tools; stakeholder management; English.",
+      "added": "2026-12-12",
       "type": "full-time",
       "pay": {
         "min": null,
         "max": null,
         "basis": "unknown",
-        "note": "Not posted. Tokyo tech pay is far above Nepal pay. Visa sponsor and relocation support offered."
+        "note": "Not posted; relocation package provided."
       }
     },
     {
-      "id": "mercor-bi-dashboard-expert-2026-12",
-      "title": "BI Dashboard Expert – Evaluator (AI training)",
-      "org": "Mercor",
-      "location": "Remote",
+      "id": "mode-mobile-sr-data-analyst-monetization-2026-12",
+      "title": "Sr. Data Analyst – Monetization (Remote)",
+      "org": "Mode Mobile",
+      "location": "Remote (worldwide)",
       "mode": "Remote",
       "sector": "Data & tech",
       "deadline": null,
       "status": "verify",
-      "link": "https://himalayas.app/companies/mercor/jobs/bi-dashboard-expert-evaluator",
+      "link": "https://remotive.com/remote/jobs/data/senior-data-analyst-6189503",
       "fit": 60,
-      "why": "Hourly side work judging BI dashboards and reports. Your 5+ years of reporting and dashboards fit. Flexible hours, so it can sit alongside your job.",
-      "requirements": "5+ years in BI dashboards or performance reporting; Master's preferred. Listing open until 31 Jan 2027.",
-      "added": "2026-12-06",
+      "why": "Full-time remote analytics role using SQL, Python and LTV modelling, close to your Daraz work. You lack pricing and paywall testing for apps.",
+      "requirements": "4+ yrs analytics (monetization/pricing preferred); SQL and Python; LTV modelling and revenue forecasting; pricing A/B tests.",
+      "added": "2026-12-12",
+      "type": "full-time",
+      "pay": {
+        "min": null,
+        "max": null,
+        "basis": "unknown",
+        "note": "Not posted; equity and bonus mentioned. US employer."
+      }
+    },
+    {
+      "id": "wwb-rfq-consultants-financial-inclusion-2026-12",
+      "title": "Consultant pool (Request for Qualifications)",
+      "org": "Women's World Banking",
+      "location": "Remote, some in-country work",
+      "mode": "Remote",
+      "sector": "Development & climate",
+      "deadline": null,
+      "status": "verify",
+      "link": "https://www.womensworldbanking.org/careers/request-for-qualifications-rfq-consultants-for-womens-world-banking-projects/",
+      "fit": 60,
+      "why": "Consultant pool for financial inclusion and banking projects: research, data, dashboards and models. Close to your bank and research work. They often want 5–10+ years of consulting, a stretch.",
+      "requirements": "Master's in economics/finance/business; typically 5–10+ yrs; financial inclusion or BFSI; research and data analysis; CV in their format. Open until filled.",
+      "added": "2026-12-12",
       "type": "consultancy",
       "pay": {
         "min": null,
         "max": null,
-        "basis": "posted",
-        "note": "USD 80–120 per hour (as posted)."
+        "basis": "unknown",
+        "note": "Fee set per project."
       }
     },
     {
@@ -538,7 +626,7 @@
       "sector": "Banking & risk",
       "deadline": null,
       "status": "verify",
-      "link": "https://himalayas.app/companies/inv/jobs/financial-institutions-specialist-freelance-ai-trainer-project",
+      "link": "https://job-boards.greenhouse.io/agency/jobs/4784903101",
       "fit": 58,
       "why": "Freelance work teaching AI about banking, credit risk and lending. This matches your bank job directly. Pay varies a lot by task.",
       "requirements": "Knowledge of banking, credit risk, regulation or lending. Listing open until 19 Dec 2026.",
@@ -574,25 +662,69 @@
       }
     },
     {
-      "id": "paypay-senior-ds-credit-modeling-2026-12",
-      "title": "Senior Data Scientist, Credit Modeling",
-      "org": "PayPay (Japanese payments app)",
-      "location": "Japan",
+      "id": "exness-risk-analyst-payments-limassol-2026-12",
+      "title": "Risk Analyst (Payments)",
+      "org": "Exness (online trading / fintech)",
+      "location": "Limassol, Cyprus",
       "mode": "Abroad",
       "sector": "Banking & risk",
       "deadline": null,
       "status": "verify",
-      "link": "https://job-boards.greenhouse.io/paypay/jobs/5020968004",
-      "fit": 55,
-      "why": "Credit risk modelling, exactly your bank work, with visa and relocation support. They want about 6 years of data science or machine learning, so it is a stretch. The posting may be older, so check it is still open.",
-      "requirements": "Typically 6+ years in data science or applied ML; Python, SQL; scikit-learn or XGBoost; credit risk a plus.",
-      "added": "2026-12-06",
+      "link": "https://www.shecodes.io/jobs/risk-analyst-exness-b33334",
+      "fit": 58,
+      "why": "Payments risk and fraud analytics, with full relocation including visa and housing. Your risk modelling, SQL and Python fit the 2–4 years asked. You have less fraud and payments work than credit.",
+      "requirements": "2–4 yrs in risk, fraud, payments or analytics; SQL, Python; reporting/dashboards; business English.",
+      "added": "2026-12-12",
       "type": "full-time",
       "pay": {
         "min": null,
         "max": null,
         "basis": "unknown",
-        "note": "Not posted. Senior data science pay in Japan is far above Nepal pay. Visa and relocation support offered."
+        "note": "Not posted; competitive salary, bonus and full relocation package."
+      }
+    },
+    {
+      "id": "alignerr-ai-tutor-financial-analyst-2026-12",
+      "title": "AI Tutor – Financial Analyst (freelance)",
+      "org": "Alignerr",
+      "location": "Remote",
+      "mode": "Remote",
+      "sector": "Finance & strategy",
+      "deadline": null,
+      "status": "verify",
+      "link": "https://job-boards.greenhouse.io/alignerr/jobs/4409178007",
+      "fit": 58,
+      "why": "Flexible AI-training side work for finance analysts using Python and SQL. Open outside the US, but pay may be lower outside the US.",
+      "requirements": "FP&A, budgeting and forecasting experience; Python, SQL or similar.",
+      "added": "2026-12-12",
+      "type": "consultancy",
+      "pay": {
+        "min": null,
+        "max": null,
+        "basis": "posted",
+        "note": "USD 15–60 per hour; may vary by location. Flexible hours."
+      }
+    },
+    {
+      "id": "mode-mobile-sr-data-analyst-user-acquisition-2026-12",
+      "title": "Sr. Data Analyst – User Acquisition (Remote)",
+      "org": "Mode Mobile",
+      "location": "Remote (check Nepal is allowed)",
+      "mode": "Remote",
+      "sector": "Data & tech",
+      "deadline": null,
+      "status": "verify",
+      "link": "https://arc.dev/remote-jobs/j/mode-mobile-sr-data-analyst-user-acquisition-remote-przbizd1hb",
+      "fit": 56,
+      "why": "Growth analytics that fits your CRM and incentive work (cohorts, LTV, SQL, Python). You lack mobile attribution tools like AppsFlyer or Adjust. Boards disagree on location limits.",
+      "requirements": "4+ yrs analytics, 2+ in user acquisition; one MMP (AppsFlyer, Adjust etc.); SQL and Python; LTV/cohort models; A/B testing.",
+      "added": "2026-12-12",
+      "type": "full-time",
+      "pay": {
+        "min": null,
+        "max": null,
+        "basis": "unknown",
+        "note": "Not posted; pay plus equity mentioned."
       }
     },
     {
@@ -648,7 +780,7 @@
       "sector": "Data & tech",
       "deadline": null,
       "status": "verify",
-      "link": "https://globalfundforaneweconomy.applytojob.com/apply/Ild1i2eZis/Fundraising-CRM-And-Data-Consultant",
+      "link": "https://philanthropy.org/jobs/j/a71283bc934c/fundraising-crm-and-data-consultant",
       "fit": 55,
       "why": "Part-time remote data cleaning and CRM work, about 80 hours a month. Your CRM experience fits. Salesforce is a strong advantage, and it may be heavy on top of your job.",
       "requirements": "About 5+ years of CRM or database work; data cleaning and de-duplication; Salesforce a strong advantage. Starts December 2026.",
@@ -659,6 +791,50 @@
         "max": null,
         "basis": "unknown",
         "note": "Not posted."
+      }
+    },
+    {
+      "id": "sanima-gic-data-analyst-2026-12",
+      "title": "Data Analyst",
+      "org": "Sanima GIC Insurance Ltd.",
+      "location": "Kathmandu",
+      "mode": "Nepal",
+      "sector": "Data & tech",
+      "deadline": null,
+      "status": "verify",
+      "link": "https://www.sgic.com.np/careers/data-analyst",
+      "fit": 55,
+      "why": "BI analyst role at an insurer using SQL and Power BI, which match your work. It asks for a quantitative degree (statistics, maths, CS). No deadline shown.",
+      "requirements": "Degree in a quantitative field; 3+ yrs data analytics with BI focus; strong SQL; Power BI.",
+      "added": "2026-12-12",
+      "type": "full-time",
+      "pay": {
+        "min": 60000,
+        "max": 110000,
+        "basis": "market estimate",
+        "note": "Not posted. Bank Officer range used as a proxy."
+      }
+    },
+    {
+      "id": "unicef-protection-analysis-data-analyst-2026-12",
+      "title": "Data Analyst Consultant – Protection Analysis (remote, 8.5 months)",
+      "org": "UNICEF",
+      "location": "Remote (Geneva), no travel",
+      "mode": "Remote",
+      "sector": "Development & climate",
+      "deadline": null,
+      "status": "verify",
+      "link": "https://jobs.unicef.org/jobs/data-analyst-consultant-protection-analysis-emops-gccs-child-protection-geneva-switzerland-8-5-months-remote-no-travel-597420-switzerland",
+      "fit": 55,
+      "why": "Remote data consultancy open to all, using Excel, Power Query and Power BI. It asks 5–8 years plus humanitarian work. A copy of the posting says it closes 14 Dec; check the official page.",
+      "requirements": "Master's (or bachelor's + 2 yrs); 5–8 yrs; Excel/Power Query, Power BI, statistics; Python/R/SQL desirable. Req 597420.",
+      "added": "2026-12-12",
+      "type": "consultancy",
+      "pay": {
+        "min": null,
+        "max": null,
+        "basis": "unknown",
+        "note": "Fee not posted; you send your own financial proposal."
       }
     },
     {
@@ -684,6 +860,28 @@
       }
     },
     {
+      "id": "mercor-finance-expert-network-2026-12",
+      "title": "Finance Expert talent network (AI training, part-time)",
+      "org": "Mercor",
+      "location": "Remote (countries not named)",
+      "mode": "Remote",
+      "sector": "Finance & strategy",
+      "deadline": null,
+      "status": "verify",
+      "link": "https://work.mercor.com/jobs/list_AAABn6ZaffA_zLBWI3xHLrJ0",
+      "fit": 52,
+      "why": "Open finance network with credit, retail banking and model-risk projects that match your bank work. Pay is high but depends on the project. Eligible countries are not named.",
+      "requirements": "Professional finance experience; clear writing; resume plus short AI interview.",
+      "added": "2026-12-12",
+      "type": "consultancy",
+      "pay": {
+        "min": null,
+        "max": null,
+        "basis": "posted",
+        "note": "USD 60–180 per hour depending on project. Part-time."
+      }
+    },
+    {
       "id": "fusemachines-data-analyst-looker-2026-12",
       "title": "Data Analyst – Looker",
       "org": "Fusemachines",
@@ -692,7 +890,7 @@
       "sector": "Data & tech",
       "deadline": null,
       "status": "verify",
-      "link": "https://fusemachines.applytojob.com/apply/sPsb3Lpi8X/Data-Analyst-Looker",
+      "link": "https://www.jobtarget.com/jobs/jt-peia21kqvr/data-analyst-looker-kathmandu",
       "fit": 50,
       "why": "Analytics role at an AI firm. Your SQL, Python and 5+ years fit. They need 2+ years of Looker/LookML, which you likely do not have.",
       "requirements": "Bachelor's or Master's in a quantitative field; 5+ years analytics/BI; 2+ years Looker/LookML; SQL and Python. Posted 30 Nov 2026.",
@@ -706,25 +904,47 @@
       }
     },
     {
-      "id": "ide-climate-resilience-agriculture-officer-2026-11",
-      "title": "Climate, Resilience and Agriculture Officer (Nepali nationals)",
-      "org": "iDE Nepal",
-      "location": "Kathmandu",
-      "mode": "Nepal",
-      "sector": "Development & climate",
+      "id": "micro1-financial-data-analyst-2026-12",
+      "title": "Financial Data Analyst (AI training, hourly)",
+      "org": "micro1",
+      "location": "Remote",
+      "mode": "Remote",
+      "sector": "Finance & strategy",
       "deadline": null,
       "status": "verify",
-      "link": "https://np.linkedin.com/jobs/sustainability-jobs?countryRedirected=1",
+      "link": "https://jobs.micro1.ai/post/40864aea-0626-49b4-abe1-16e9728e79df",
+      "fit": 48,
+      "why": "Hourly side work with finance data. It asks for financial data labelling experience, which you lack. It may already be filled.",
+      "requirements": "3+ yrs finance/financial analysis; advanced Excel/Sheets; data labelling experience; English.",
+      "added": "2026-12-12",
+      "type": "consultancy",
+      "pay": {
+        "min": null,
+        "max": null,
+        "basis": "posted",
+        "note": "USD 40–65 per hour."
+      }
+    },
+    {
+      "id": "agoda-fpa-senior-analyst-bangkok-2026-12",
+      "title": "FP&A Senior Analyst (relocation provided)",
+      "org": "Agoda",
+      "location": "Bangkok, Thailand",
+      "mode": "Abroad",
+      "sector": "Finance & strategy",
+      "deadline": null,
+      "status": "verify",
+      "link": "https://job-boards.greenhouse.io/agoda/jobs/8071238",
       "fit": 45,
-      "why": "Strong climate theme, but the role is field and agriculture focused. Your finance and data skills are only a partial match.",
-      "requirements": "Posted on LinkedIn in November 2026. Deadline not confirmed. Search the title on LinkedIn.",
-      "added": "2026-11-26",
+      "why": "Commercial finance / FP&A role with relocation. Stretch: it asks 6–8 years in finance, and your work is mostly analytics. Your MBA, modelling and SQL help.",
+      "requirements": "6–8 yrs in commercial finance, business partnering or FP&A; modelling and forecasting; SQL/Tableau nice to have.",
+      "added": "2026-12-12",
       "type": "full-time",
       "pay": {
-        "min": 80000,
-        "max": 150000,
-        "basis": "market estimate",
-        "note": "Not posted. INGO officer roles usually pay about NPR 80k–150k a month."
+        "min": null,
+        "max": null,
+        "basis": "unknown",
+        "note": "Not posted; relocation provided."
       }
     },
     {
@@ -860,6 +1080,28 @@
       }
     },
     {
+      "id": "unops-finance-senior-analyst-copenhagen-2026-12",
+      "title": "Finance Senior Analyst (Analytics & Reporting)",
+      "org": "UNOPS",
+      "location": "Copenhagen, Denmark",
+      "mode": "Abroad",
+      "sector": "Finance & strategy",
+      "deadline": "2026-12-10",
+      "status": "closed",
+      "link": "https://careers.unops.org/careersmarketplace/JobDetail/Finance-Senior-Analyst-Analytics-Reporting/5182",
+      "fit": 60,
+      "why": "Finance data and reporting role at UN headquarters, open to all nationalities. Your MBA and data work fit. They want finance reporting experience in an international organisation, which you do not have yet.",
+      "requirements": "Bachelor's + 4 years or Master's + 2 years in finance, data science, economics or business; large datasets and data visualisation tools. IICA-1 (ICS-9).",
+      "added": "2026-12-06",
+      "type": "full-time",
+      "pay": {
+        "min": null,
+        "max": null,
+        "basis": "UN scale",
+        "note": "International IICA-1 contract in Copenhagen, paid in USD or DKK. Far above Nepal pay. Exact amount not posted."
+      }
+    },
+    {
       "id": "wbg-ypp-2028",
       "title": "World Bank Group Young Professionals Program (next round)",
       "org": "World Bank Group (World Bank, IFC, MIGA)",
@@ -892,7 +1134,7 @@
       "status": "closed",
       "link": "https://jobs.aiib.org/go/Graduate-Program/9829501/",
       "fit": 50,
-      "why": "Two-year rotational programme in infrastructure and green finance. Applications usually run December to mid-February; not open yet on 5 Dec 2026. Past calls set a maximum of about 5 years of experience, so you are borderline. Check each stream's rule.",
+      "why": "Two-year rotational programme in infrastructure and green finance. Applications usually run December to mid-February; not open yet on 5 Dec 2026. Past calls set a maximum of about 5 years of experience, so you are borderline. Check each stream's rule. Note: the limit is 1–2 years' experience with a master's or 2–3 with a bachelor's, so you are likely over it.",
       "requirements": "Master's degree with 1–2 years relevant experience (maximum about 5 years in past calls); fluent English.",
       "added": "2026-11-26",
       "type": "full-time",
@@ -918,7 +1160,7 @@
     {
       "name": "SANDEE research grants",
       "link": "https://www.icimod.org/sandee/research-grants/",
-      "note": "Call usually opens in November, deadline end of December. No new call seen as of 5 Dec 2026."
+      "note": "Call usually opens in November, deadline end of December. No new call seen as of 12 Dec 2026 (late or skipped this year)."
     },
     {
       "name": "Asia Foundation Development Fellows",
@@ -1004,6 +1246,11 @@
       "name": "UNOPS careers",
       "link": "https://careers.unops.org/",
       "note": "Home-based and Copenhagen data and finance roles, open to all nationalities."
+    },
+    {
+      "name": "ILO Nepal (EWPN) finance consultancies",
+      "link": "https://www.ungm.org/Public/Notice",
+      "note": "MSME loan-readiness and bank-linkage consultancies closed 16 Nov 2026. More finance calls likely; search ILO Nepal on UNGM."
     }
   ],
   "pay_reference": [
